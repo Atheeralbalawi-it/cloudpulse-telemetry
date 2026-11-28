@@ -24,7 +24,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Automated Pytest Suite
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Verify Docker Image Build
         run: docker build -t cloudpulse-engine:latest .
